@@ -12,3 +12,4 @@
 
 # Historias de Usuario
 * [Listado de Epicas](Listado-Epicas)
+* [Listado Detallado de HU](Listado-HU)

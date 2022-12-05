@@ -1,10 +1,10 @@
 # Sprints de Desarrollo
 
-El desarrollo del producto se efectuará en procesos de desarrollo iterativos de 2 semanas (Sprints de Desarrollo). La estimación inicial de desarrollo indica que se requieren 174 horas para desarrollar las actividades identificadas.
+El desarrollo del producto se efectuará en procesos de desarrollo iterativos de 2 semanas (Sprints de Desarrollo). La estimación inicial de desarrollo indica que se requieren 234 horas para desarrollar las actividades identificadas.
 
-Durante cada semana de desarrollo se estima que se dedicaran 30 horas al desarrollo del proyecto, por lo que se estima que el desarrollo de las actividades puede tardar 6 semanas (12/Dic/2022 al 23/Jan/2023).
+Durante cada semana de desarrollo se estima que se dedicaran 30 horas al desarrollo del proyecto, por lo que se estima que el desarrollo de las actividades puede tardar 8 semanas (12/Dic/2022 al 06/Feb/2023).
 
-De acuerdo a lo anterior, se estructuraron 3 Sprints de desarrollo de 2 semanas cada uno, a continuacion se detallan las actividades de cada Sprint.
+De acuerdo a lo anterior, se estructuraron 4 Sprints de desarrollo de 2 semanas cada uno, a continuacion se detallan las actividades de cada Sprint.
 
 ## Sprint 1
 En este Sprint se abarcaran las tareas relacionadas con la infraestructura de AWS y las funcionalidades de los usuarios que usaran el sistema (12/Dic/2022 - 26/Dic/2022)

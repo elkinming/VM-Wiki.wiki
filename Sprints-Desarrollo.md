@@ -21,4 +21,7 @@ En este Sprint se terminaran procesos especializados de visitantes de tipo "Cont
 
 ![USM - VM - Sprint 3](https://user-images.githubusercontent.com/48721616/205642334-db1b532c-cabc-47b1-9665-9cfb513158eb.jpg)
 
+## Sprint 4
+En este Sprint se realizaran las labores de pruebas y ajustes del producto. Se realizaran las pruebas en ambientes reales y se trabajara en la documentacion del proyecto. (23/Jan/2023 - 06/Feb/2023)
+
 

@@ -1,4 +1,4 @@
-# Sprints de Desarrollo V1
+# Sprints de Desarrollo V2
 
 Con base en el desempeño del desarrollo del Sprint 1 se realizó un ajuste en el alcance de los sprints subsiguientes (Sprint 2, Sprint 3 y Sprint 4). Se redujo el alcance de 60 puntos por Sprint a 45 puntos por Sprint.
 

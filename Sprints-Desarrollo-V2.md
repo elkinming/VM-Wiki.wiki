@@ -1,6 +1,6 @@
 # Sprints de Desarrollo V2
 
-Con base en el desempeño del desarrollo del Sprint 1 se realizó un ajuste en el alcance de los sprints subsiguientes (Sprint 2, Sprint 3 y Sprint 4). Se redujo el alcance de 60 puntos por Sprint a 45 puntos por Sprint.
+Debido a los problemas durante la terminación de Sprint 3 hubo tareas en Sprint 4 que no se terminaron. Se realizó una planeación de las tareas de Sprint 5 con el fin de terminar la totalidad de las tareas planificadas inicialmente.
 
 ## Sprint 1 **Ejecutado** (12/Dic/2022 - 26/Dic/2022)
 

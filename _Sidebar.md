@@ -18,4 +18,4 @@
 * [Sprints de Desarrollo V0](Sprints-Desarrollo)
 * [Sprints de Desarrollo V1](Sprints-Desarrollo-V1)
 * [Sprints de Desarrollo V2](Sprints-Desarrollo-V2)
-* [Sprint 5](Sprint-5)
+* [Sprint 6](Sprint-6)

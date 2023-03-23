@@ -13,6 +13,7 @@
 # Historias de Usuario
 * [Listado de Epicas](Listado-Epicas)
 * [Listado Detallado de HU](Listado-HU)
+* [Listado Detallado de HU Sprint 6](Listado-HU-SP6)
 
 # Planeación de Desarrollo
 * [Sprints de Desarrollo V0](Sprints-Desarrollo)

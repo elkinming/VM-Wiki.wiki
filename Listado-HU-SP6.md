@@ -18,7 +18,7 @@
 ## HU400 - Generación de Reportes
 | HU | Estimado de Tiempo (Horas)| 
 | ----- | :-----: |
-| HU204: Internacionalización modulo de Reportes| 4 h
+| HU404: Internacionalización modulo de Reportes| 4 h
 
 ## HU500 - Actividades Transversales
 | HU | Estimado de Tiempo (Horas)| 

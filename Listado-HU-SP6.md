@@ -13,7 +13,7 @@
 | HU | Estimado de Tiempo (Horas)| 
 | ----- | :-----: |
 | HU306: Internacionalización modulo de registro de visitas| 10 h
-| HU306: Funcionalidad de emails de verificación antes del registro de entrada| 16 h
+| HU307: Funcionalidad de emails de verificación antes del registro de entrada| 16 h
 
 ## HU400 - Generación de Reportes
 | HU | Estimado de Tiempo (Horas)| 
